@@ -7,7 +7,7 @@ Launch Affign and select the input and output directories using the appropriate 
 
 The input directory should contain the images that you want to align in the order that you want them aligned. **The first valid image of this directory is important.** This is the reference image, and after the alignment process finishes, all aligned images will have the same size (height & width) and the faces will appear in the same location as the reference image. Affign will automatically try to find a valid reference if the first image is not valid. If you want the resulting images to be a certain size, then ensure that your reference image is the right size.   
 
-Note that the images in the input directory should remain unchanged, and altered copies are saved to the output directory. The output directory should be a different directory where you want the aligned images to be generated, since the file names will be the same (for now) and you will overwrite your original images.
+Note that the images in the input directory should remain unchanged, and altered copies are saved to the output directory. The output directory should be a different directory where you want the aligned images to be generated (unless you want all images to be in the same directory). As of version 0.1.1 the names of the output files will be the original name of the image with "_aligned" appended to it.
 
 ![dirselect](https://i.imgur.com/eS7Pc9O.png)
 
