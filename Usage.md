@@ -43,4 +43,6 @@ Your images or your video should now be available in your output directory, alon
 
 ## Tips
 ### Use Cases
-Affign cannot be used to align all images magically! It works by detecting the face and using the positions of facial landmarks to 'move' an image into the right spot. This means it need to detect your face, and the shape predictor is trained for faces that are facing the camera directly. So if your project includes pictures that do not show a clear, front-facing image of your face, then these images might fail to be detected.   
+Affign cannot be used to align all images magically! It works by detecting the face and using the positions of facial landmarks to 'move' an image into the right spot. This means it need to detect your face, and the shape predictor is trained for faces that are facing the camera directly. This prevents Affign from working as expected in a few situations:   
+* If your project includes pictures that do not show a clear, front-facing image of your face, then these images might fail to be detected.
+* If your project contains images that contain multiple faces, then Affign will skip the image as it does not know which to use.
